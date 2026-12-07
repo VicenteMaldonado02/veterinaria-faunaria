@@ -37,3 +37,6 @@ parece importante que la app de feedback constante)
 
 -Botón para cambiar el estado (Podría ser una opción de editar si nos vemos
 muy abrumados)
+
+-Puede que haya fallado haciendo el commit-push así que enviaré más archivos.
+David no te burles
