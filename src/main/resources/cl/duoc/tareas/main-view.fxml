@@ -1,14 +1,144 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="MainController"
-            prefHeight="400.0" prefWidth="600.0">
+<VBox prefHeight="556.0" prefWidth="1151.0" spacing="12" style="-fx-font-size: 13px;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.tareas.controller.MainController">
+    <padding>
+        <Insets bottom="16" left="16" right="16" top="16" />
+    </padding>
+   <Label prefHeight="19.0" prefWidth="316.0" text="VETERINARIA FAUNARIA -- REGISTRO DE MASCOTAS" />
 
-</AnchorPane>
+    <HBox prefHeight="511.0" prefWidth="1106.0" spacing="16" VBox.vgrow="ALWAYS">
+      <children>
+         <VBox prefHeight="511.0" prefWidth="387.0">
+            <children>
+               <Label text="Datos generales" />
+               <GridPane>
+                 <columnConstraints>
+                   <ColumnConstraints hgrow="SOMETIMES" maxWidth="302.0" minWidth="10.0" prefWidth="174.0" />
+                   <ColumnConstraints hgrow="SOMETIMES" maxWidth="292.0" minWidth="10.0" prefWidth="155.0" />
+                 </columnConstraints>
+                 <rowConstraints>
+                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                     <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                     <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                 </rowConstraints>
+                  <children>
+                     <Label text="Tipo de Mascota" />
+                     <Label text="Edad (0 a 20)" GridPane.rowIndex="1" />
+                     <Label text="Peso (Mayor a 0 menor a 30)" GridPane.rowIndex="2" />
+                     <ComboBox prefHeight="27.0" prefWidth="308.0" GridPane.columnIndex="1" />
+                     <Label text="Sexo (Macho/Hembra)" GridPane.rowIndex="3" />
+                     <TextField GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                     <TextField prefHeight="27.0" prefWidth="247.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                     <TextField GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                     <ComboBox prefHeight="27.0" prefWidth="232.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                     <Label text="Propietario" GridPane.rowIndex="4" />
+                  </children>
+               </GridPane>
+               <Separator prefHeight="15.0" prefWidth="336.0" />
+               <Label text="Datos del perro" />
+               <GridPane>
+                 <columnConstraints>
+                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                 </columnConstraints>
+                 <rowConstraints>
+                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                 </rowConstraints>
+                  <children>
+                     <Label text="Raza" />
+                     <Label text="Tamaño" GridPane.rowIndex="1" />
+                     <TextField GridPane.columnIndex="1" />
+                     <ComboBox prefHeight="27.0" prefWidth="197.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                  </children>
+               </GridPane>
+               <Separator prefHeight="15.0" prefWidth="336.0" />
+               <Label text="Datos del gato" />
+               <GridPane>
+                 <columnConstraints>
+                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                 </columnConstraints>
+                 <rowConstraints>
+                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                 </rowConstraints>
+                  <children>
+                     <Label text="Color de pelaje" />
+                     <Label text="Entorno habitual" GridPane.rowIndex="1" />
+                     <ComboBox prefHeight="27.0" prefWidth="211.0" GridPane.columnIndex="1" />
+                     <ComboBox prefHeight="27.0" prefWidth="233.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                  </children>
+               </GridPane>
+               <Separator prefHeight="16.0" prefWidth="336.0" />
+               <Label text="Datos del ave" />
+               <GridPane>
+                 <columnConstraints>
+                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                 </columnConstraints>
+                 <rowConstraints>
+                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                 </rowConstraints>
+                  <children>
+                     <Label text="Especie" />
+                     <Label text="Envergadura de ala" GridPane.rowIndex="1" />
+                     <TextField GridPane.columnIndex="1" />
+                     <TextField GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                  </children>
+               </GridPane>
+               <Separator prefHeight="15.0" prefWidth="336.0" />
+               <HBox prefHeight="0.0" prefWidth="336.0">
+                  <children>
+                     <VBox prefHeight="200.0" prefWidth="100.0">
+                        <children>
+                           <Button mnemonicParsing="false" prefHeight="27.0" prefWidth="86.0" text="Registrar" />
+                        </children>
+                     </VBox>
+                     <VBox prefHeight="37.0" prefWidth="146.0">
+                        <children>
+                           <Button mnemonicParsing="false" prefHeight="27.0" prefWidth="129.0" text="Cancelar edición" />
+                        </children>
+                     </VBox>
+                  </children></HBox>
+            </children>
+         </VBox>
+         <VBox prefHeight="511.0" prefWidth="819.0">
+            <children>
+               <TableView prefHeight="447.0" prefWidth="583.0">
+                 <columns>
+                   <TableColumn prefWidth="78.0" text="Código" />
+                   <TableColumn prefWidth="161.0" text="Nombre" />
+                     <TableColumn prefWidth="86.0" text="Tipo" />
+                     <TableColumn prefWidth="105.0" text="Estado" />
+                     <TableColumn prefWidth="135.0" text="Propietario" />
+                     <TableColumn prefWidth="76.0" text="RUT" />
+                     <TableColumn prefWidth="126.0" text="Telefono" />
+                 </columns>
+               </TableView>
+               <HBox prefHeight="14.0" prefWidth="768.0">
+                  <children>
+                     <VBox prefHeight="27.0" prefWidth="96.0">
+                        <children>
+                           <Button mnemonicParsing="false" prefHeight="27.0" prefWidth="74.0" text="Editar" />
+                        </children>
+                     </VBox>
+                     <VBox prefHeight="48.0" prefWidth="140.0">
+                        <children>
+                           <Button mnemonicParsing="false" prefHeight="27.0" prefWidth="82.0" text="Eliminar" />
+                        </children>
+                     </VBox>
+                  </children>
+               </HBox>
+            </children>
+         </VBox>
+      </children>
+    </HBox>
+</VBox>
