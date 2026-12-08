@@ -1,4 +1,6 @@
 package cl.duoc.faunaria.model;
 
-public class Describible {
+public interface Describible {
+
+    String GenerarDescripcion();
 }

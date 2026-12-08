@@ -35,9 +35,9 @@
                      <Label text="Sexo (Macho/Hembra)" GridPane.rowIndex="3" />
                      <TextField GridPane.columnIndex="1" GridPane.rowIndex="1" />
                      <TextField prefHeight="27.0" prefWidth="247.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
-                     <TextField GridPane.columnIndex="1" GridPane.rowIndex="3" />
-                     <ComboBox prefHeight="27.0" prefWidth="232.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                     <ComboBox prefHeight="27.0" prefWidth="232.0" promptText="RUT- Nombre completo" GridPane.columnIndex="1" GridPane.rowIndex="4" />
                      <Label text="Propietario" GridPane.rowIndex="4" />
+                     <ComboBox prefHeight="27.0" prefWidth="251.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
                   </children>
                </GridPane>
                <Separator prefHeight="15.0" prefWidth="336.0" />
