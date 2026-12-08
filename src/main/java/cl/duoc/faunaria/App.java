@@ -1,4 +1,4 @@
-package cl.duoc.tareas;
+package cl.duoc.faunaria;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;

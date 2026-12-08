@@ -1,4 +1,4 @@
-package cl.duoc.tareas.dao;
+package cl.duoc.faunaria.dao;
 
 public interface PropietarioDAO {
 }

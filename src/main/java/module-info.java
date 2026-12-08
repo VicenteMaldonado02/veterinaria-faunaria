@@ -1,7 +1,7 @@
-module cl.duoc.tareas {
+module cl.duoc.faunaria {
     requires javafx.controls;
     requires javafx.fxml;
 
-    opens cl.duoc.tareas to javafx.fxml;
-    exports cl.duoc.tareas;
+    opens cl.duoc.faunaria to javafx.fxml;
+    exports cl.duoc.faunaria;
 }

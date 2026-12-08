@@ -4,7 +4,7 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<VBox prefHeight="556.0" prefWidth="1151.0" spacing="12" style="-fx-font-size: 13px;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.tareas.controller.MainController">
+<VBox prefHeight="556.0" prefWidth="1151.0" spacing="12" style="-fx-font-size: 13px;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.faunaria.controller.MainController">
     <padding>
         <Insets bottom="16" left="16" right="16" top="16" />
     </padding>
