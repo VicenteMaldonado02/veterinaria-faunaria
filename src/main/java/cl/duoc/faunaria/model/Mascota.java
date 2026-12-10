@@ -36,6 +36,10 @@ public abstract class Mascota implements Describible{
         return peso;
     }
 
+    public String getSexo() {
+        return sexo;
+    }
+
     public Estado getEstado() {
         return estado;
     }
