@@ -3,6 +3,7 @@ CREATE DATABASE IF NOT EXISTS faunaria
     COLLATE utf8mb4_0900_ai_ci;
 
 USE faunaria;
+DROP TABLE IF EXISTS mascota;
 
 -- Propietario (rut normalizado: sin puntos y con guion, ej: 12345678-5)
 CREATE TABLE IF NOT EXISTS propietario (
@@ -27,7 +28,7 @@ CREATE TABLE IF NOT EXISTS mascota (
 
     -- Propios del perro
     raza            VARCHAR(20)   NULL,
-    tamano          VARCHAR(10)   NULL,
+    tamanio          VARCHAR(10)   NULL,
     -- Propios del gato
     color_pelaje    VARCHAR(10)   NULL,
     entorno         VARCHAR(10)   NULL,
@@ -51,16 +52,16 @@ CREATE TABLE IF NOT EXISTS mascota (
     CONSTRAINT chk_masc_tipo   CHECK (tipo IN ('PERRO', 'GATO', 'AVE')),
 
     CONSTRAINT chk_masc_perro CHECK (
-                                        tipo <> 'PERRO' OR (raza IS NOT NULL AND tamano IS NOT NULL
+                                        tipo <> 'PERRO' OR (raza IS NOT NULL AND tamanio IS NOT NULL
                                         AND color_pelaje IS NULL AND entorno IS NULL
                                         AND especie_ave IS NULL AND envergadura IS NULL)),
     CONSTRAINT chk_masc_gato CHECK (
                                        tipo <> 'GATO' OR (color_pelaje IS NOT NULL AND entorno IS NOT NULL
-                                       AND raza IS NULL AND tamano IS NULL
+                                       AND raza IS NULL AND tamanio IS NULL
                                        AND especie_ave IS NULL AND envergadura IS NULL)),
     CONSTRAINT chk_masc_ave CHECK (
                                       tipo <> 'AVE' OR (especie_ave IS NOT NULL AND envergadura BETWEEN 2 AND 100
-                                      AND raza IS NULL AND tamano IS NULL
+                                      AND raza IS NULL AND tamanio IS NULL
                                       AND color_pelaje IS NULL AND entorno IS NULL))
     );
 
