@@ -10,35 +10,31 @@ import java.util.Locale;
 
 public class MySqlMascotaDAO implements MascotaDAO {
 
-    //Busca mascota con su propietario para reconsturir el objeto
-    private static final String SQL_SELECT_BASE=
-            "SELECT m.codigo, m.nombre, m.edad, m.peso, m.sexo, m.estado, m.tipo, m.rut_propietario,"
-            + "m.raza, m.tamanio, m.color_pelaje, m.entorno, m.especie_ave, m.envergadura,"
-            + "p.nombre_completo, p.telefono"
-            + "FROM mascota m JOIN propietario p ON p.rut =  m.rut_propietario";
+    //Busca mascota con su propietario para reconstruir el objeto
+    private static final String SQL_SELECT_BASE =
+            "SELECT m.codigo, m.nombre, m.edad, m.peso, m.sexo, m.estado, m.tipo, m.rut_propietario, "
+                    + "m.raza, m.tamano, m.color_pelaje, m.entorno, m.especie_ave, m.envergadura, "
+                    + "p.nombre_completo, p.telefono "
+                    + "FROM mascota m JOIN propietario p ON p.rut = m.rut_propietario";
 
     private static final String SQL_INSERTAR =
-            "INSERT INTO mascota (codigo, nombre, edad, peso, sexo, estado, tipo, rut_propietario,"
-            +"raza, tamanio, color_pelaje, entorno, especie_ave, envergadura) "
-            + "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
+            "INSERT INTO mascota (codigo, nombre, edad, peso, sexo, estado, tipo, rut_propietario, "
+                    + "raza, tamano, color_pelaje, entorno, especie_ave, envergadura) "
+                    + "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
 
-    private static final String SQL_BUSCAR = SQL_SELECT_BASE + "WHERE m.codigo = ?";
-    private static final String SQL_LISTAR = SQL_SELECT_BASE + "ORDER BY m.codigo";
+    private static final String SQL_BUSCAR = SQL_SELECT_BASE + " WHERE m.codigo = ?";
+    private static final String SQL_LISTAR = SQL_SELECT_BASE + " ORDER BY m.codigo";
 
     private static final String SQL_MODIFICAR =
             "UPDATE mascota SET nombre = ?, edad = ?, peso = ?, sexo = ?, estado = ?, rut_propietario = ?, "
-            + "raza = ?, tamanio = ?, color_pelaje = ?, envergadura = ? "
-            + "WHERE m.codigo = ?";
+                    + "raza = ?, tamano = ?, color_pelaje = ?, entorno = ?, especie_ave = ?, envergadura = ? "
+                    + "WHERE codigo = ?";
 
-    private static final String SQL_ELIMINAR = "DELETE FROM mascota WHERE m.codigo = ?";
+    private static final String SQL_ELIMINAR = "DELETE FROM mascota WHERE codigo = ?";
     private static final String SQL_CONTAR_PROPIETARIO =
-            "SELECT COUNT(*) " +
-                    "FROM mascota" +
-                    "WHERE rut_propietario = ?";
-    private static final String SQL_CONTAR_TIPO_ACTIVAS=
-            "SELECT COUNT(*) " +
-                    "FROM mascota " +
-                    "WHERE tipo = ? AND estado <> 'ATENDIDA'";
+            "SELECT COUNT(*) FROM mascota WHERE rut_propietario = ?";
+    private static final String SQL_CONTAR_TIPO_ACTIVAS =
+            "SELECT COUNT(*) FROM mascota WHERE tipo = ? AND estado <> 'ATENDIDA'";
     private static final String SQL_ULTIMO_CODIGO = "SELECT MAX(codigo) FROM mascota";
 
     @Override
