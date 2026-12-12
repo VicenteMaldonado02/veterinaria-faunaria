@@ -13,22 +13,14 @@ import java.util.List;
 
 public class MySqlPropietarioDAO implements PropietarioDAO {
 
-    private static final String SQL_INSERTAR=
-            "INSERT INTO propietario" +
-                    "(rut,nombre_completo,telefono)" +
-                    "VALUES (?,?,?)";
-
+    private static final String SQL_INSERTAR =
+            "INSERT INTO propietario (rut, nombre_completo, telefono) VALUES (?, ?, ?)";
     private static final String SQL_BUSCAR =
-            "SELECT rut, nombre_completo, telefono" +
-                    "FROM propietario " +
-                    "WHERE rut=?";
-
+            "SELECT rut, nombre_completo, telefono FROM propietario WHERE rut = ?";
     private static final String SQL_LISTAR =
             "SELECT rut, nombre_completo, telefono FROM propietario ORDER BY nombre_completo";
-
     private static final String SQL_MODIFICAR =
             "UPDATE propietario SET nombre_completo = ?, telefono = ? WHERE rut = ?";
-
     private static final String SQL_ELIMINAR =
             "DELETE FROM propietario WHERE rut = ?";
 

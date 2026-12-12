@@ -213,11 +213,16 @@ public class MainController {
         ejecutarSeguro(() -> {
             boolean editando = propietarioEnEdicion != null;
             if (editando) {
-                propietarioServicio.modificar(propietarioEnEdicion.getRut(), txtNombrePropietario.getText(), txtTelefono.getText());
+                propietarioServicio.modificar(propietarioEnEdicion.getRut(),
+                        txtNombrePropietario.getText(), txtTelefono.getText());
+            } else {
+                propietarioServicio.registrar(txtRut.getText(),
+                        txtNombrePropietario.getText(), txtTelefono.getText());
             }
             limpiarFormularioPropietario();
+            recargarPropietarios();
             recargarMascotas();
-            mostrarInfo(editando ? "Propietario modificado" : "Propietario registrado.");
+            mostrarInfo(editando ? "Propietario modificado." : "Propietario registrado.");
         });
     }
 

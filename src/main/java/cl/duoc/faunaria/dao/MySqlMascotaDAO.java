@@ -13,13 +13,13 @@ public class MySqlMascotaDAO implements MascotaDAO {
     //Busca mascota con su propietario para reconstruir el objeto
     private static final String SQL_SELECT_BASE =
             "SELECT m.codigo, m.nombre, m.edad, m.peso, m.sexo, m.estado, m.tipo, m.rut_propietario, "
-                    + "m.raza, m.tamano, m.color_pelaje, m.entorno, m.especie_ave, m.envergadura, "
+                    + "m.raza, m.tamanio, m.color_pelaje, m.entorno, m.especie_ave, m.envergadura, "
                     + "p.nombre_completo, p.telefono "
                     + "FROM mascota m JOIN propietario p ON p.rut = m.rut_propietario";
 
     private static final String SQL_INSERTAR =
             "INSERT INTO mascota (codigo, nombre, edad, peso, sexo, estado, tipo, rut_propietario, "
-                    + "raza, tamano, color_pelaje, entorno, especie_ave, envergadura) "
+                    + "raza, tamanio, color_pelaje, entorno, especie_ave, envergadura) "
                     + "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
 
     private static final String SQL_BUSCAR = SQL_SELECT_BASE + " WHERE m.codigo = ?";
@@ -27,7 +27,7 @@ public class MySqlMascotaDAO implements MascotaDAO {
 
     private static final String SQL_MODIFICAR =
             "UPDATE mascota SET nombre = ?, edad = ?, peso = ?, sexo = ?, estado = ?, rut_propietario = ?, "
-                    + "raza = ?, tamano = ?, color_pelaje = ?, entorno = ?, especie_ave = ?, envergadura = ? "
+                    + "raza = ?, tamanio = ?, color_pelaje = ?, entorno = ?, especie_ave = ?, envergadura = ? "
                     + "WHERE codigo = ?";
 
     private static final String SQL_ELIMINAR = "DELETE FROM mascota WHERE codigo = ?";
@@ -207,8 +207,8 @@ public class MySqlMascotaDAO implements MascotaDAO {
 
             switch (tipo) {
                 case "PERRO":
-                    return new Perro(codigo,nombre,edad,peso,sexo,propietario,estado,
-                            resultado.getString("raza"),resultado.getString("tamanio"));
+                    return new Perro(codigo, nombre, edad, peso, sexo, propietario, estado,
+                            resultado.getString("raza"), resultado.getString("tamanio"));
                 case "GATO":
                     return new Gato(codigo,nombre,edad,peso,sexo,propietario,estado,
                             resultado.getString("color_pelaje"),resultado.getString("entorno"));
