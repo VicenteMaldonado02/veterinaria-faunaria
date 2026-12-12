@@ -2,7 +2,7 @@ package cl.duoc.faunaria.model;
 
 public enum Estado {
     REGISTRADA("Registrada"),
-    EN_ATENCION("En atencioN"),
+    EN_ATENCION("En atencion"),
     ATENDIDA("Atendida");
 
     private final String etiqueta;

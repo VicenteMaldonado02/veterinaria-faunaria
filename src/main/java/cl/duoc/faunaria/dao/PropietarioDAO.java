@@ -15,5 +15,5 @@ public interface PropietarioDAO {
 
     void modificar(Propietario propietario) throws PersistenciaException;
 
-    void elminar(String rut) throws PersistenciaException;
+    void eliminar(String rut) throws PersistenciaException;
 }
