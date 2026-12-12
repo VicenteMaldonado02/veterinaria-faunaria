@@ -4,141 +4,228 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<VBox prefHeight="690.0" prefWidth="1151.0" spacing="12" style="-fx-font-size: 13px;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.faunaria.controller.MainController">
+<VBox prefHeight="690.0" prefWidth="1151.0" spacing="12" style="-fx-font-size: 13px;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="cl.duoc.faunaria.controller.MainController">
     <padding>
         <Insets bottom="16" left="16" right="16" top="16" />
     </padding>
-   <Label prefHeight="19.0" prefWidth="316.0" text="VETERINARIA FAUNARIA -- REGISTRO DE MASCOTAS" />
 
-    <HBox prefHeight="511.0" prefWidth="1106.0" spacing="16" VBox.vgrow="ALWAYS">
-      <children>
-         <VBox prefHeight="511.0" prefWidth="387.0">
-            <children>
-               <Label text="Datos generales" />
-               <GridPane>
-                 <columnConstraints>
-                   <ColumnConstraints hgrow="SOMETIMES" maxWidth="302.0" minWidth="10.0" prefWidth="174.0" />
-                   <ColumnConstraints hgrow="SOMETIMES" maxWidth="292.0" minWidth="10.0" prefWidth="155.0" />
-                 </columnConstraints>
-                 <rowConstraints>
-                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                     <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                     <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                 </rowConstraints>
-                  <children>
-                     <Label text="Tipo de Mascota" />
-                     <Label text="Edad (0 a 20)" GridPane.rowIndex="1" />
-                     <Label text="Peso (Mayor a 0 menor a 30)" GridPane.rowIndex="2" />
-                     <ComboBox prefHeight="27.0" prefWidth="308.0" GridPane.columnIndex="1" />
-                     <Label text="Sexo (Macho/Hembra)" GridPane.rowIndex="3" />
-                     <TextField GridPane.columnIndex="1" GridPane.rowIndex="1" />
-                     <TextField prefHeight="27.0" prefWidth="247.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
-                     <ComboBox prefHeight="27.0" prefWidth="232.0" promptText="RUT- Nombre completo" GridPane.columnIndex="1" GridPane.rowIndex="4" />
-                     <Label text="Propietario" GridPane.rowIndex="4" />
-                     <ComboBox prefHeight="27.0" prefWidth="251.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
-                  </children>
-               </GridPane>
-               <Separator prefHeight="15.0" prefWidth="336.0" />
-               <Label text="Datos del perro" />
-               <GridPane>
-                 <columnConstraints>
-                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                 </columnConstraints>
-                 <rowConstraints>
-                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                 </rowConstraints>
-                  <children>
-                     <Label text="Raza" />
-                     <Label text="Tamaño" GridPane.rowIndex="1" />
-                     <TextField GridPane.columnIndex="1" />
-                     <ComboBox prefHeight="27.0" prefWidth="197.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
-                  </children>
-               </GridPane>
-               <Separator prefHeight="15.0" prefWidth="336.0" />
-               <Label text="Datos del gato" />
-               <GridPane>
-                 <columnConstraints>
-                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                 </columnConstraints>
-                 <rowConstraints>
-                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                 </rowConstraints>
-                  <children>
-                     <Label text="Color de pelaje" />
-                     <Label text="Entorno habitual" GridPane.rowIndex="1" />
-                     <ComboBox prefHeight="27.0" prefWidth="211.0" GridPane.columnIndex="1" />
-                     <ComboBox prefHeight="27.0" prefWidth="233.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
-                  </children>
-               </GridPane>
-               <Separator prefHeight="16.0" prefWidth="336.0" />
-               <Label text="Datos del ave" />
-               <GridPane>
-                 <columnConstraints>
-                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                   <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                 </columnConstraints>
-                 <rowConstraints>
-                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                   <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                 </rowConstraints>
-                  <children>
-                     <Label text="Especie" />
-                     <Label text="Envergadura de ala" GridPane.rowIndex="1" />
-                     <TextField GridPane.columnIndex="1" />
-                     <TextField GridPane.columnIndex="1" GridPane.rowIndex="1" />
-                  </children>
-               </GridPane>
-               <Separator prefHeight="15.0" prefWidth="336.0" />
-               <HBox prefHeight="0.0" prefWidth="336.0">
-                  <children>
-                     <VBox prefHeight="200.0" prefWidth="100.0">
+    <Label style="-fx-font-weight: bold; -fx-font-size: 15px;" text="VETERINARIA FAUNARIA -- REGISTRO DE MASCOTAS" />
+
+    <TabPane fx:id="tabPrincipal" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+        <tabs>
+            <Tab text="Mascotas">
+                <content>
+                    <HBox spacing="16">
+                        <padding>
+                            <Insets bottom="12" left="12" right="12" top="12" />
+                        </padding>
                         <children>
-                           <Button mnemonicParsing="false" prefHeight="27.0" prefWidth="86.0" text="Registrar" />
+
+                            <!-- Formulario de mascota -->
+                            <VBox prefWidth="400.0" minWidth="400.0" spacing="6">
+                                <children>
+                                    <Label style="-fx-font-weight: bold;" text="Datos generales" />
+                                    <GridPane hgap="8" vgap="6">
+                                        <columnConstraints>
+                                            <ColumnConstraints minWidth="150.0" prefWidth="170.0" />
+                                            <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="200.0" />
+                                        </columnConstraints>
+                                        <children>
+                                            <Label text="Código" />
+                                            <TextField fx:id="txtCodigo" editable="false" focusTraversable="false" promptText="Automático" GridPane.columnIndex="1" />
+
+                                            <Label text="Tipo de mascota" GridPane.rowIndex="1" />
+                                            <ComboBox fx:id="cmbTipo" maxWidth="Infinity" promptText="Seleccione el tipo" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                            <Label text="Nombre" GridPane.rowIndex="2" />
+                                            <TextField fx:id="txtNombre" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                                            <Label text="Edad (0 a 20 años)" GridPane.rowIndex="3" />
+                                            <TextField fx:id="txtEdad" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                                            <Label text="Peso en kg (mayor que 0, hasta 30)" GridPane.rowIndex="4" />
+                                            <TextField fx:id="txtPeso" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                                            <Label text="Sexo" GridPane.rowIndex="5" />
+                                            <ComboBox fx:id="cmbSexo" maxWidth="Infinity" promptText="Macho / Hembra" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+                                            <Label text="Propietario" GridPane.rowIndex="6" />
+                                            <ComboBox fx:id="cmbPropietario" maxWidth="Infinity" promptText="RUT -
+                                             Nombre completo" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+
+                                            <Label text="Estado" GridPane.rowIndex="7" />
+                                            <TextField fx:id="txtEstado" editable="false" focusTraversable="false" promptText="Registrada"
+                                                       GridPane.columnIndex="1" GridPane.rowIndex="7" />
+                                        </children>
+                                    </GridPane>
+
+                                    <!-- Bloque del perro: solo se muestra si el tipo elegido es Perro -->
+                                    <VBox fx:id="boxPerro" managed="false" spacing="6" visible="false">
+                                        <children>
+                                            <Separator />
+                                            <Label style="-fx-font-weight: bold;" text="Datos del perro" />
+                                            <GridPane hgap="8" vgap="6">
+                                                <columnConstraints>
+                                                    <ColumnConstraints minWidth="150.0" prefWidth="170.0" />
+                                                    <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="200.0" />
+                                                </columnConstraints>
+                                                <children>
+                                                    <Label text="Raza" />
+                                                    <ComboBox fx:id="cmbRaza" maxWidth="Infinity" promptText="Seleccione la raza" GridPane.columnIndex="1" />
+                                                    <Label text="Tamaño" GridPane.rowIndex="1" />
+                                                    <ComboBox fx:id="cmbTamanio" maxWidth="Infinity" promptText="Seleccione el tamaño" GridPane.columnIndex="1"
+                                                              GridPane.rowIndex="1" />
+                                                </children>
+                                            </GridPane>
+                                        </children>
+                                    </VBox>
+
+                                    <!-- Bloque del gato: solo se muestra si el tipo elegido es Gato -->
+                                    <VBox fx:id="boxGato" managed="false" spacing="6" visible="false">
+                                        <children>
+                                            <Separator />
+                                            <Label style="-fx-font-weight: bold;" text="Datos del gato" />
+                                            <GridPane hgap="8" vgap="6">
+                                                <columnConstraints>
+                                                    <ColumnConstraints minWidth="150.0" prefWidth="170.0" />
+                                                    <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="200.0" />
+                                                </columnConstraints>
+                                                <children>
+                                                    <Label text="Color de pelaje" />
+                                                    <ComboBox fx:id="cmbColorPelaje" maxWidth="Infinity" promptText="Seleccione el color"
+                                                              GridPane.columnIndex="1" />
+                                                    <Label text="Entorno habitual" GridPane.rowIndex="1" />
+                                                    <ComboBox fx:id="cmbEntorno" maxWidth="Infinity" promptText="Seleccione el entorno"
+                                                              GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                                </children>
+                                            </GridPane>
+                                        </children>
+                                    </VBox>
+
+                                    <!-- Bloque del ave: solo se muestra si el tipo elegido es Ave -->
+                                    <VBox fx:id="boxAve" managed="false" spacing="6" visible="false">
+                                        <children>
+                                            <Separator />
+                                            <Label style="-fx-font-weight: bold;" text="Datos del ave" />
+                                            <GridPane hgap="8" vgap="6">
+                                                <columnConstraints>
+                                                    <ColumnConstraints minWidth="150.0" prefWidth="170.0" />
+                                                    <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="200.0" />
+                                                </columnConstraints>
+                                                <children>
+                                                    <Label text="Especie" />
+                                                    <ComboBox fx:id="cmbEspecieAve" maxWidth="Infinity" promptText="Seleccione la especie" GridPane.columnIndex="1" />
+                                                    <Label text="Envergadura de ala (2 a 100 cm)" GridPane.rowIndex="1" />
+                                                    <TextField fx:id="txtEnvergadura" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                                </children>
+                                            </GridPane>
+                                        </children>
+                                    </VBox>
+
+                                    <Separator />
+                                    <Label fx:id="lblTarifa" text="Tarifa estimada: seleccione un tipo" />
+                                    <HBox spacing="8">
+                                        <children>
+                                            <Button fx:id="btnRegistrar" onAction="#onRegistrar" prefWidth="110.0" text="Registrar" />
+                                            <Button fx:id="btnCancelarEdicion" onAction="#onCancelarEdicion" prefWidth="140.0" text="Cancelar edición" />
+                                        </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+
+                            <!-- Tabla de mascotas -->
+                            <VBox spacing="8" HBox.hgrow="ALWAYS">
+                                <children>
+                                    <TableView fx:id="tblMascotas" VBox.vgrow="ALWAYS">
+                                        <columns>
+                                            <TableColumn fx:id="colCodigo" prefWidth="80.0" text="Código" />
+                                            <TableColumn fx:id="colNombre" prefWidth="130.0" text="Nombre" />
+                                            <TableColumn fx:id="colTipo" prefWidth="70.0" text="Tipo" />
+                                            <TableColumn fx:id="colEstado" prefWidth="100.0" text="Estado" />
+                                            <TableColumn fx:id="colPropietario" prefWidth="150.0" text="Propietario" />
+                                            <TableColumn fx:id="colRutProp" prefWidth="100.0" text="RUT" />
+                                            <TableColumn fx:id="colTelefonoProp" prefWidth="95.0" text="Teléfono" />
+                                        </columns>
+                                    </TableView>
+                                    <HBox spacing="8">
+                                        <children>
+                                            <Button fx:id="btnEditar" onAction="#onEditar" prefWidth="100.0" text="Editar" />
+                                            <Button fx:id="btnEliminar" onAction="#onEliminar" prefWidth="100.0" text="Eliminar" />
+                                            <Button fx:id="btnCambiarEstado" onAction="#onCambiarEstado" prefWidth="140.0" text="Cambiar estado" />
+                                        </children>
+                                    </HBox>
+                                    <Label fx:id="lblDescripcion" text="Seleccione una mascota para ver su descripción." wrapText="true" />
+                                </children>
+                            </VBox>
                         </children>
-                     </VBox>
-                     <VBox prefHeight="37.0" prefWidth="146.0">
+                    </HBox>
+                </content>
+            </Tab>
+
+            <!-- ===================== PESTAÑA PROPIETARIOS ===================== -->
+            <Tab text="Propietarios">
+                <content>
+                    <HBox spacing="16">
+                        <padding>
+                            <Insets bottom="12" left="12" right="12" top="12" />
+                        </padding>
                         <children>
-                           <Button mnemonicParsing="false" prefHeight="27.0" prefWidth="129.0" text="Cancelar edición" />
+
+                            <!-- Formulario de propietario -->
+                            <VBox minWidth="400.0" prefWidth="400.0" spacing="6">
+                                <children>
+                                    <Label style="-fx-font-weight: bold;" text="Datos del propietario" />
+                                    <GridPane hgap="8" vgap="6">
+                                        <columnConstraints>
+                                            <ColumnConstraints minWidth="150.0" prefWidth="170.0" />
+                                            <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="200.0" />
+                                        </columnConstraints>
+                                        <children>
+                                            <Label text="RUT (ej: 12345678-5)" />
+                                            <TextField fx:id="txtRut" GridPane.columnIndex="1" />
+
+                                            <Label text="Nombre completo" GridPane.rowIndex="1" />
+                                            <TextField fx:id="txtNombrePropietario" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                                            <Label text="Teléfono (9 dígitos)" GridPane.rowIndex="2" />
+                                            <TextField fx:id="txtTelefono" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                                        </children>
+                                    </GridPane>
+                                    <Separator />
+                                    <HBox spacing="8">
+                                        <children>
+                                            <Button fx:id="btnRegistrarPropietario" onAction="#onRegistrarPropietario" prefWidth="110.0" text="Registrar" />
+                                            <Button fx:id="btnCancelarEdicionPropietario" onAction="#onCancelarEdicionPropietario" prefWidth="140.0"
+                                                    text="Cancelar edición" />
+                                        </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+
+                            <!-- Tabla de propietarios -->
+                            <VBox spacing="8" HBox.hgrow="ALWAYS">
+                                <children>
+                                    <TableView fx:id="tblPropietarios" VBox.vgrow="ALWAYS">
+                                        <columns>
+                                            <TableColumn fx:id="colPropRut" prefWidth="120.0" text="RUT" />
+                                            <TableColumn fx:id="colPropNombre" prefWidth="280.0" text="Nombre completo" />
+                                            <TableColumn fx:id="colPropTelefono" prefWidth="120.0" text="Teléfono" />
+                                        </columns>
+                                    </TableView>
+                                    <HBox spacing="8">
+                                        <children>
+                                            <Button fx:id="btnEditarPropietario" onAction="#onEditarPropietario" prefWidth="100.0" text="Editar" />
+                                            <Button fx:id="btnEliminarPropietario" onAction="#onEliminarPropietario" prefWidth="100.0" text="Eliminar" />
+                                        </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
                         </children>
-                     </VBox>
-                  </children></HBox>
-            </children>
-         </VBox>
-         <VBox prefHeight="511.0" prefWidth="819.0">
-            <children>
-               <TableView prefHeight="447.0" prefWidth="583.0">
-                 <columns>
-                   <TableColumn prefWidth="78.0" text="Código" />
-                   <TableColumn prefWidth="161.0" text="Nombre" />
-                     <TableColumn prefWidth="86.0" text="Tipo" />
-                     <TableColumn prefWidth="105.0" text="Estado" />
-                     <TableColumn prefWidth="135.0" text="Propietario" />
-                     <TableColumn prefWidth="76.0" text="RUT" />
-                     <TableColumn prefWidth="126.0" text="Telefono" />
-                 </columns>
-               </TableView>
-               <HBox prefHeight="14.0" prefWidth="768.0">
-                  <children>
-                     <VBox prefHeight="27.0" prefWidth="96.0">
-                        <children>
-                           <Button mnemonicParsing="false" prefHeight="27.0" prefWidth="74.0" text="Editar" />
-                        </children>
-                     </VBox>
-                     <VBox prefHeight="48.0" prefWidth="140.0">
-                        <children>
-                           <Button mnemonicParsing="false" prefHeight="27.0" prefWidth="82.0" text="Eliminar" />
-                        </children>
-                     </VBox>
-                  </children>
-               </HBox>
-            </children>
-         </VBox>
-      </children>
-    </HBox>
+                    </HBox>
+                </content>
+            </Tab>
+
+        </tabs>
+    </TabPane>
 </VBox>
