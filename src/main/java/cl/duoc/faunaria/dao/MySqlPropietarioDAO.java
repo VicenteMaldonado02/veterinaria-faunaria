@@ -93,7 +93,7 @@ public class MySqlPropietarioDAO implements PropietarioDAO {
     }
 
     @Override
-    public void elminar(String rut) throws PersistenciaException {
+    public void eliminar(String rut) throws PersistenciaException {
         try (Connection conexion = ConexionBD.getConexion();
         PreparedStatement ps = conexion.prepareStatement(SQL_ELIMINAR)) {
             ps.setString(1,rut);

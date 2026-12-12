@@ -49,7 +49,7 @@ public class Perro extends Mascota{
     }
 
     @Override
-    public String generarDescripcion() {
+    public String GenerarDescripcion() {
         return "Perro de raza" + raza + " y tamaño " + tamanio.toLowerCase() + ".";
     }
 }
