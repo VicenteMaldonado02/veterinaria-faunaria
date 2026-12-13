@@ -28,6 +28,6 @@ public interface MascotaDAO {
     //Contamos "Perro" "Gato "Ave" (para que funcione en Mascota.getTipo())
     int contarActivasPorTipo(String tipo) throws PersistenciaException;
 
-    //Busca el mayor código guardado (null si no hay mascotas) y se usa para el GeneradorCodigo
+    //Busca el mayor código guardado (null si no hay mascotas) y se usa para el GeneradorCodigo.
     String obtenerUltimoCodigo() throws PersistenciaException;
 }
