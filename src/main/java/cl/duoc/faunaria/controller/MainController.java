@@ -431,6 +431,8 @@ public class MainController {
         }
 
 
+        //Métodos de apoyo
+
         private int leerEntero(TextField campo, String nombreCampo) {
             String texto = campo.getText() == null ? "" : campo.getText().trim();
             if (texto.isEmpty()) {
@@ -458,7 +460,6 @@ public class MainController {
             return "$" + FORMATO_PESOS.format(monto);
         }
 
-        /** Ejecuta una acción y muestra en un Alert cualquier error de datos, de reglas o de base de datos. */
         private void ejecutarSeguro(Accion accion) {
             try {
                 accion.ejecutar();
